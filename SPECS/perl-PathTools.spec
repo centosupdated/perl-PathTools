@@ -1,7 +1,7 @@
 %global base_version 3.62
 Name:           perl-PathTools
 Version:        3.63
-Release:        367%{?dist}
+Release:        368%{?dist}
 Summary:        PathTools Perl module (Cwd, File::Spec)
 # Cwd.xs:                   BSD
 # other files:              GPL+ or Artistic
@@ -85,6 +85,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 3.63-368
+- Rebuild with enable hardening (bug #1636329)
+
 * Sat Feb 11 2017 Fedora Release Engineering <releng@fedoraproject.org> - 3.63-367
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_26_Mass_Rebuild
 
